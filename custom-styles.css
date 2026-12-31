@@ -1,5 +1,5 @@
 .bx--header {
-  background: #1a2023 !important;
+  background: #0F1F3D !important;
   border-width: 0 0 1px 0 !important;
   border-style: solid !important;
   border-color: rgba(255, 255, 255, 0.12) !important;
@@ -41,9 +41,106 @@ pre[class*='language-'] {
 }
 
 .bx--switcher__item-link:hover:not(.bx--switcher__item-link--selected) {
-  background: #1a2023 !important;
+  background: #0F1F3D !important;
 }
 
 .search-bar-wrapper {
   width: 20rem !important;
+}
+/* Tarvent brand (tarvent.com): navy #0F1F3D, blue #4291EB, green #67B952, dark #111517, light #F3F4F8;
+   Space Grotesk for headings, Inter for text. Fonts are loaded by the Google Fonts entry in magidoc.mjs. */
+:root {
+  --tv-navy: #0F1F3D;
+  --tv-blue: #4291EB;
+  --tv-green: #67B952;
+  --tv-dark: #111517;
+  --tv-light: #F3F4F8;
+}
+
+body,
+.bx--side-nav,
+.bx--content,
+p, li, td, th {
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif !important;
+}
+
+h1, h2, h3, h4,
+.bx--side-nav__submenu-title,
+.bx--header__name {
+  font-family: 'Space Grotesk', 'Inter', sans-serif !important;
+  color: var(--tv-dark);
+}
+
+.bx--content a,
+.bx--link {
+  color: var(--tv-blue) !important;
+}
+
+.bx--side-nav {
+  background: var(--tv-light) !important;
+}
+
+.bx--side-nav__link[aria-current='page'],
+.bx--side-nav__link--current {
+  border-left: 3px solid var(--tv-blue) !important;
+}
+
+.bx--header__menu-item {
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.bx--header__menu-item:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Tables in the guide pages */
+.bx--content table {
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+.bx--content th,
+.bx--content td {
+  border: 1px solid #dde1e8;
+  padding: 6px 10px;
+  vertical-align: top;
+}
+
+.bx--content th {
+  background: var(--tv-light);
+}
+
+/* Header links (tarvent.com, sign in): the template draws them as icon-only buttons with a hover tooltip; show the label. */
+.bx--header a > .bx--header__action.bx--btn--icon-only {
+  width: auto !important;
+  padding: 0 14px !important;
+  background: transparent !important;
+}
+
+.bx--header a > .bx--header__action .bx--assistive-text {
+  position: static !important;
+  clip: auto !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 8px 0 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  border: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+  color: #fff !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  white-space: nowrap !important;
+  transform: none !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: none;
+}
+
+.bx--header a > .bx--header__action .bx--assistive-text::before,
+.bx--header a > .bx--header__action::before {
+  display: none !important;
 }
