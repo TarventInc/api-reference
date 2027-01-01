@@ -1,0 +1,1 @@
+import{n as e}from"../chunks/XKyaHtl9.js";import{n as t}from"../chunks/DQzi5uFN.js";import{r as n}from"../chunks/Dt6SQIN_.js";var r=e({load:()=>i});function i(){throw t(301,n)}export{r as universal};

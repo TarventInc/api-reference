@@ -162,7 +162,9 @@ html:root[theme=g100] {--lightningcss-light:initial;--lightningcss-dark: ;color-
   z-index: 8100 !important;
 }
 
-.bx--header__global > button.bx--header__action {
+/* The search button is a header action too (icon-only on narrow screens): it stays where it is. Only the app menu
+   button (not a .bx--btn) moves; matching both put the search icon under the 9 dots on phones (owner, 2027-01-01). */
+.bx--header__global > button.bx--header__action:not(.bx--btn) {
   position: absolute !important;
   left: 0 !important;
   top: 0 !important;
@@ -174,4 +176,28 @@ html:root[theme=g100] {--lightningcss-light:initial;--lightningcss-dark: ;color-
   z-index: 8100 !important;
   border-left: 0 !important;
   border-right: 1px solid rgba(0, 0, 0, .12) !important;
+}
+
+/* A list written as HTML in a page (Carbon resets plain lists), e.g. the Downloads links on Welcome; matches the markdown lists. */
+ul.tv-list {
+  list-style: none;
+  margin: 0 0 1.5rem 1.5rem;
+  padding: 0;
+}
+
+ul.tv-list li {
+  position: relative;
+  padding-left: 1.25rem;
+  margin: .5rem 0;
+  line-height: 1.5;
+}
+
+ul.tv-list li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+}
+
+ul.tv-list a {
+  text-decoration: none;
 }
