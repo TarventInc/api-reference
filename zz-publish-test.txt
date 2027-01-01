@@ -1,1 +1,0 @@
-Test file for the docs publish step; the next release should delete it.
